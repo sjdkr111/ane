@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>نظام التحليل السري</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <div class="card" id="mainCard">
+            <div class="logo">🧠</div>
+
+            <h1>نظام التحليل السري</h1>
+            <p class="subtitle">
+                نظام متطور لتحليل الشخصية والكشف عن المعلومات المخفية
+            </p>
+
+            <div class="warning">
+                ⚠️ هذا النظام مخصص للأشخاص الذين يعتقدون أنهم أذكياء
+            </div>
+
+            <input
+                type="text"
+                id="nameInput"
+                placeholder="اكتب اسم الشخص..."
+                maxlength="30"
+            >
+
+            <button id="startBtn">
+                🔍 بدء التحليل
+            </button>
+
+            <p class="tiny">الإصدار 4.7.9 — نظام سري للغاية</p>
+        </div>
+
+        <div class="card hidden" id="loadingCard">
+
+            <div class="spinner"></div>
+
+            <h2 id="loadingTitle">جاري بدء التحليل...</h2>
+
+            <div class="progress">
+                <div id="progressBar"></div>
+            </div>
+
+            <p id="loadingText">الاتصال بقاعدة البيانات...</p>
+
+            <div class="terminal" id="terminal"></div>
+
+        </div>
+
+        <div class="card hidden" id="resultCard">
+
+            <div class="danger">⚠️ تم اكتشاف نتائج خطيرة</div>
+
+            <div class="profile">
+                <div class="avatar">👤</div>
+                <h2 id="resultName"></h2>
+            </div>
+
+            <div class="resultBox">
+                <span>🧠 مستوى الذكاء</span>
+                <strong id="iq"></strong>
+            </div>
+
+            <div class="resultBox">
+                <span>🎭 نسبة التصنع</span>
+                <strong id="fake"></strong>
+            </div>
+
+            <div class="resultBox">
+                <span>📱 وقت استخدام الهاتف</span>
+                <strong id="phone"></strong>
+            </div>
+
+            <div class="resultBox">
+                <span>🍟 مستوى الزنخ</span>
+                <strong id="zank"></strong>
+            </div>
+
+            <div class="finalMessage" id="finalMessage"></div>
+
+            <button id="againBtn">
+                🔄 تحليل شخص آخر
+            </button>
+
+        </div>
+
+    </div>
+
+    <footer>
+        SECRET ANALYSIS SYSTEM © 2026
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,302 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    background:
+        radial-gradient(circle at top, #172033 0%, #080b12 45%, #030408 100%);
+    color: white;
+    font-family: Arial, sans-serif;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    overflow-x: hidden;
+}
+
+.container {
+    width: 92%;
+    max-width: 480px;
+}
+
+.card {
+    background: rgba(18, 23, 35, 0.96);
+    border: 1px solid #30394d;
+    border-radius: 22px;
+    padding: 30px;
+    box-shadow: 0 20px 70px rgba(0, 0, 0, 0.55);
+    text-align: center;
+
+    animation: appear 0.5s ease;
+}
+
+.hidden {
+    display: none;
+}
+
+.logo {
+    width: 75px;
+    height: 75px;
+    margin: 0 auto 18px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 38px;
+    background: #202a3d;
+    border-radius: 50%;
+    border: 1px solid #46536c;
+}
+
+h1 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #9ca7ba;
+    line-height: 1.7;
+    font-size: 14px;
+}
+
+.warning {
+    margin: 22px 0;
+    padding: 13px;
+    background: rgba(255, 180, 0, 0.08);
+    border: 1px solid rgba(255, 180, 0, 0.25);
+    border-radius: 12px;
+
+    color: #ffc857;
+    font-size: 13px;
+}
+
+input {
+    width: 100%;
+    padding: 15px;
+
+    border: 1px solid #374158;
+    border-radius: 12px;
+
+    background: #0b0f18;
+    color: white;
+
+    outline: none;
+    font-size: 16px;
+    text-align: center;
+
+    margin-bottom: 12px;
+}
+
+input:focus {
+    border-color: #657697;
+}
+
+button {
+    width: 100%;
+    padding: 15px;
+
+    border: none;
+    border-radius: 12px;
+
+    background: #ffffff;
+    color: #090c12;
+
+    font-size: 16px;
+    font-weight: bold;
+
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    transform: translateY(-2px);
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+.tiny {
+    color: #596377;
+    font-size: 10px;
+    margin-top: 18px;
+}
+
+/* Loading */
+
+.spinner {
+    width: 60px;
+    height: 60px;
+
+    margin: 10px auto 25px;
+
+    border: 5px solid #252d3d;
+    border-top-color: white;
+    border-radius: 50%;
+
+    animation: spin 1s linear infinite;
+}
+
+#loadingTitle {
+    margin-bottom: 20px;
+}
+
+#loadingText {
+    color: #9ca7ba;
+    margin-top: 14px;
+    font-size: 13px;
+}
+
+.progress {
+    width: 100%;
+    height: 9px;
+
+    background: #080b12;
+    border-radius: 20px;
+
+    overflow: hidden;
+}
+
+#progressBar {
+    width: 0%;
+    height: 100%;
+    background: white;
+
+    transition: width 0.3s ease;
+}
+
+.terminal {
+    height: 100px;
+    margin-top: 20px;
+
+    background: #05070b;
+    border: 1px solid #202738;
+    border-radius: 10px;
+
+    padding: 12px;
+
+    text-align: left;
+    direction: ltr;
+
+    color: #7e8da8;
+    font-family: monospace;
+    font-size: 11px;
+
+    overflow: hidden;
+}
+
+/* Results */
+
+.danger {
+    background: rgba(255, 60, 60, 0.1);
+    border: 1px solid rgba(255, 60, 60, 0.3);
+
+    color: #ff7777;
+
+    padding: 12px;
+    border-radius: 10px;
+
+    margin-bottom: 22px;
+
+    font-size: 13px;
+}
+
+.profile {
+    margin-bottom: 20px;
+}
+
+.avatar {
+    width: 65px;
+    height: 65px;
+
+    margin: auto auto 10px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #202a3d;
+    border-radius: 50%;
+
+    font-size: 30px;
+}
+
+.resultBox {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 15px;
+    margin: 9px 0;
+
+    background: #0d121c;
+    border: 1px solid #222b3c;
+
+    border-radius: 12px;
+
+    text-align: right;
+}
+
+.resultBox span {
+    color: #9ca7ba;
+    font-size: 13px;
+}
+
+.resultBox strong {
+    font-size: 16px;
+}
+
+.finalMessage {
+    margin: 20px 0;
+
+    padding: 18px;
+
+    background: #171e2c;
+    border-radius: 14px;
+
+    line-height: 1.8;
+    font-size: 15px;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+footer {
+    position: fixed;
+    bottom: 12px;
+
+    color: #394255;
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+@media (max-width: 500px) {
+
+    .card {
+        padding: 23px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+}
